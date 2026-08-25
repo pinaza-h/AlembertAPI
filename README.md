@@ -1,4 +1,4 @@
-# AlembertAPI 🧮
+# AlembertAPI 
 
 **AlembertAPI** is a high-performance Numerical Series Solver Engine & REST API built with **FastAPI**, **SymPy**, and **Pydantic** for analyzing mathematical series ($\sum u_n$).
 
@@ -6,9 +6,9 @@ Given any general term $u_n$, AlembertAPI runs it through a 7-step mathematical 
 
 ---
 
-## ✨ Features
+##  Features
 
-- 🧠 **Automated 7-Step Solver Pipeline**:
+-  **Automated 7-Step Solver Pipeline**:
   1. **Divergence Grossière Test** ($\lim_{n \to +\infty} u_n \neq 0$)
   2. **Geometric Series Test** ($c \cdot r^n$)
   3. **Harmonic Series Test** ($\frac{1}{an+b}$)
@@ -16,13 +16,13 @@ Given any general term $u_n$, AlembertAPI runs it through a 7-step mathematical 
   5. **Cauchy Root Test** ($\lim \sqrt[n]{|u_n|}$)
   6. **D'Alembert Ratio Test** ($\lim |\frac{u_{n+1}}{u_n}|$)
   7. **Telescoping Series Test** ($\sum u_n = S$)
-- ⚡ **Flexible Input Parsing**: Automatically supports human math syntax like `5n` (implicit multiplication) and `n^2` power notation.
-- 🚀 **Interactive OpenAPI / Swagger Documentation**: Available out of the box at `/docs`.
-- 📐 **Strict Pydantic Validation & Microsecond Benchmarks**: Type-safe REST request/response schemas with execution time tracking.
+-  **Flexible Input Parsing**: Automatically supports human math syntax like `5n` (implicit multiplication) and `n^2` power notation.
+-  **Interactive OpenAPI / Swagger Documentation**: Available out of the box at `/docs`.
+-  **Strict Pydantic Validation & Microsecond Benchmarks**: Type-safe REST request/response schemas with execution time tracking.
 
 ---
 
-## 🏗️ Project Architecture
+##  Project Architecture
 
 ```
 AlembertAPI/
@@ -52,7 +52,7 @@ AlembertAPI/
 
 ---
 
-## ⚡ Quick Start
+##  Quick Start
 
 ### 1. Installation
 
@@ -74,7 +74,7 @@ Open **[http://127.0.0.1:8000/docs](http://127.0.0.1:8000/docs)** in your web br
 
 ---
 
-## 📡 API Endpoint Reference
+##  API Endpoint Reference
 
 ### `POST /analyze`
 
