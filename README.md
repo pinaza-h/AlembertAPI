@@ -111,6 +111,3 @@ Engine health check endpoint.
 
 ---
 
-## 📄 License
-
-Distributed under the MIT License.
