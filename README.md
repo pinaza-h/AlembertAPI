@@ -1,5 +1,5 @@
 # AlembertAPI 
-![]([Banner](https://raw.githubusercontent.com/pinaza-h/AlembertAPI/refs/heads/main/Gemini_Generated_Image_oranlvoranlvoran.png))
+![](https://raw.githubusercontent.com/pinaza-h/AlembertAPI/refs/heads/main/Gemini_Generated_Image_oranlvoranlvoran.png)
 **AlembertAPI** is a high-performance Numerical Series Solver Engine & REST API built with **FastAPI**, **SymPy**, and **Pydantic** for analyzing mathematical series ($\sum u_n$).
 
 Given any general term $u_n$, AlembertAPI runs it through a 7-step mathematical theorem pipeline in strict logical order, determining whether the series converges or diverges along with detailed mathematical justifications and execution benchmarks.
